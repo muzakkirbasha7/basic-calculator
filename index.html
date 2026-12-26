@@ -5,7 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Basic Calculator</title>
   <link rel="stylesheet" href="style.css" />
-</head>
+<!-- muse-bg --><style>
+body{background:linear-gradient(160deg,#0f172a,#1e3a8a) !important;background-attachment:fixed !important;position:relative}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 15% 20%,#38bdf855,transparent 35%),radial-gradient(circle at 85% 15%,#38bdf833,transparent 30%),radial-gradient(circle at 80% 90%,#38bdf844,transparent 35%),radial-gradient(circle at 10% 85%,#38bdf82e,transparent 30%);animation:museBgFloat 18s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);background-size:26px 26px;opacity:.35}
+@keyframes museBgFloat{from{transform:translate3d(-2%,-1%,0) scale(1)}to{transform:translate3d(2%,2%,0) scale(1.06)}}
+</style></head>
 <body>
   <main class="calculator" aria-label="Basic calculator">
     <div class="display">
